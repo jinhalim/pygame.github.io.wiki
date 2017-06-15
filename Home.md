@@ -9,6 +9,9 @@
 ----------
 **시작 화면**
 
+**메인화면**
+![메인화면](https://github.com/jinhalim/pygame.github.io/blob/master/tetrs_pygame/newpygame/%EB%A9%94%EC%9D%B8%20%ED%99%94%EB%A9%B4.png)
+
 
 ----------
 #### 기능소개
@@ -57,4 +60,3 @@ shooting모드
 * tetris 클릭: 이미지가 띄워지고 tetris 모드 실행
 * shooting 클릭: 이미지가 띄워지고 shooting 모드 실행
 * (shooting 모드에는 화살표왼쪽, a: 피스를 왼쪽으로 이동, 화살표 오른쪽, d:피스 오른쪽으로 이동이 없다.)
-
