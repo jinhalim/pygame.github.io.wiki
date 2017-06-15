@@ -4,14 +4,19 @@
 
 ----------
  **소개**
+과제로 시작했지만 점점 혼란으로 빠지고 이상한 테트리스입니다.
 사용 언어: python
+사용 os: mac os
 
 ----------
+
 **시작 화면**
+![시작 화면](https://github.com/jinhalim/pygame.github.io/blob/master/tetrs_pygame/newpygame/%EC%8B%9C%EC%9E%91%ED%99%94%EB%A9%B4.png)
 
 **메인화면**
 ![메인화면](https://github.com/jinhalim/pygame.github.io/blob/master/tetrs_pygame/newpygame/%EB%A9%94%EC%9D%B8%20%ED%99%94%EB%A9%B4.png)
-
+**알고리즘 순서도**
+![알고리즘 순서도](https://github.com/jinhalim/pygame.github.io/blob/master/tetrs_pygame/newpygame/tetris.png)
 
 ----------
 #### 기능소개
@@ -45,8 +50,9 @@ tetris 모드
 shooting모드
 
  1. 빔(피스)으로 MIN이라는 피스만 내려온다.
- 2. 바닥에 닿거나 아래 피스에 닿으면 사라짐
- 3. 특정 키로는 빔(피스)의 x좌표를 변경할 수 없다.
+ 2. 빔(피스)이(가) 바닥에 닿거나 아래 피스에 닿으면 사라짐
+ 3. 특정 키로는 빔(피스)의 y좌표를 변경할 수 없다.
+
 ----------
 **사용자 메뉴얼**
 
@@ -60,3 +66,6 @@ shooting모드
 * tetris 클릭: 이미지가 띄워지고 tetris 모드 실행
 * shooting 클릭: 이미지가 띄워지고 shooting 모드 실행
 * (shooting 모드에는 화살표왼쪽, a: 피스를 왼쪽으로 이동, 화살표 오른쪽, d:피스 오른쪽으로 이동이 없다.)
+
+----------
+진하림 깃허브 https://github.com/jinhalim/pygame.github.io
